@@ -1,0 +1,352 @@
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    margin:0;
+    background:#f2f2f2;
+    direction:rtl;
+    
+}
+
+
+
+header{
+
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+
+}
+
+
+
+main{
+
+    padding:20px;
+}
+
+
+
+/* الأقسام الأربعة */
+
+.categories{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+
+
+}
+
+
+
+.category{
+
+    height:150px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    box-shadow:0 3px 10px #aaa;
+
+}
+
+
+
+.category:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+/* زر الفواتير */
+
+.history-btn{
+
+    margin-top:20px;
+
+    padding:15px 30px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#333;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* صفحة المنتجات */
+
+.products{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+
+
+.food{
+
+    padding:15px;
+
+    background:white;
+
+    border-radius:10px;
+
+    border:none;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    box-shadow:0 2px 8px #bbb;
+
+}
+
+
+
+.food:hover{
+
+    background-color: #aaa;
+
+}
+
+
+
+
+
+/* الطلب */
+
+.order-box{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 3px 10px #bbb;
+
+}
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+th,td{
+
+    border:1px solid #ddd;
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+
+
+input,select,textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:8px 0;
+
+    border-radius:8px;
+
+    border:1px solid #aaa;
+
+    font-size:16px;
+
+}
+
+
+
+textarea{
+
+    height:80px;
+
+}
+
+
+
+
+
+button{
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+#printBtn{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#008000;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
+
+
+/* الفواتير القديمة */
+
+#historyPage{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+
+
+.facture{
+
+    background:#eee;
+
+    margin:10px 0;
+
+    padding:15px;
+
+    border-radius:10px;
+
+}
+
+
+
+
+
+/* الفاتورة */
+
+#invoice{
+
+    display:none;
+
+}
+
+
+
+
+
+/* للهاتف */
+
+@media(max-width:800px){
+
+
+.categories{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+.products{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+.category{
+
+    height:120px;
+
+    font-size:20px;
+
+}
+
+
+main{
+
+    padding:10px;
+
+}
+
+
+}
+
+
+
+
+
+
+@media(max-width:450px){
+
+
+.products{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.category{
+
+    height:100px;
+
+}
+
+
+}

@@ -1,0 +1,272 @@
+
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Restaurant POS</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>GROMBALIA LAND</h1>
+
+</header>
+
+
+
+<main>
+
+
+<!-- الصفحة الرئيسية -->
+
+<section id="home">
+
+
+<h2>اختر القسم</h2>
+
+
+<div class="categories">
+
+
+<button class="category" onclick="showCategory('pizza')">
+pizza🍕 
+</button>
+
+
+<button class="category" onclick="showCategory('crepe')">
+crepe🫓
+</button>
+
+
+<button class="category" onclick="showCategory('drink')">
+Coffee☕🍹
+</button>
+
+
+<button class="category" onclick="showCategory('chicha')">
+chicha😮‍💨
+</button>
+
+
+</div>
+
+
+<br>
+
+
+<button class="history-btn" onclick="openHistory()">
+
+📄 الفواتير القديمة
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- المنتجات -->
+
+<section id="productsPage" style="display:none;">
+
+
+<button onclick="backHome()">
+
+⬅ رجوع
+
+</button>
+
+
+<h2 id="categoryTitle"></h2>
+
+
+<div id="products" class="products">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- الطلب -->
+
+
+<section class="order-box">
+
+
+<h2>commande</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>produits</th>
+
+<th>prix</th>
+
+<th>annuler</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="orderList">
+
+
+</tbody>
+
+
+</table>
+
+
+
+<h3>
+
+المجموع:
+<span id="totalPrice">0</span> DT
+
+</h3>
+
+
+
+
+<label>
+
+serveur
+
+</label>
+
+
+<select id="waiter">
+
+
+<option value="">nembre de serveur</option>
+
+<option>2</option>
+
+<option>3</option>
+
+<option>8</option>
+
+<option>9</option>
+
+</select>
+
+
+
+<input 
+type="text"
+id="customWaiter"
+placeholder=" ..........">
+
+
+
+
+
+<label>
+
+ramarque
+
+</label>
+
+
+<textarea 
+id="notes"
+placeholder="اكتب ملاحظات الطلب">
+
+</textarea>
+
+
+
+
+
+<button id="printBtn">
+
+🖨️ طباعة الفاتورة
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- صفحة الفواتير القديمة -->
+
+
+<section id="historyPage" style="display:none;">
+
+
+<h2>📄 الفواتير القديمة</h2>
+
+
+<div id="history">
+
+
+</div>
+
+
+<button onclick="closeHistory()" >
+
+⬅ رجوع
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+<!-- الفاتورة للطباعة -->
+
+
+<section id="invoice">
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
